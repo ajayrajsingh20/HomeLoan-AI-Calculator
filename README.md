@@ -1,2 +1,2 @@
-# HomeLoan AI Calculator v2.1 — Browser Edition
+# HomeLoan AI Calculator v2.2 — Browser Edition
 Open index.html in a browser with engine.js beside it. No installation or network dependencies. Static hosting compatible. Educational hypothetical calculations only. CSV is Excel-compatible, not native XLSX; PDF uses browser print. Annual stacked chart and full original report layout are not included. Numerical parity checked against original Python engine for five scenarios (55 metric comparisons, 15 schedule checks). Browser and mobile UI testing and public hosting remain pending. Original Python project unchanged.
